@@ -143,7 +143,6 @@ vitepress build book ──→ book/.vitepress/dist（GitHub Pages 部署）+ si
 - `book/figures/chapter-XX/`：`{figure_id}.html` 图源 + `{figure_id}.yaml` 图注册表；
 - `book/dividers/`：章/篇扉页 HTML 模板（web 内联渲染）；
 - `book/assets/`：`cover.html`（封面模板）、`cover.png`（og:image 静态产物）、`logo.svg`；
-- `promotion/`：推广文案、Slides 源文件和导出图片；
 - `book/.vitepress/dist/`：构建产物（部署目标）。
 
 ## 环境依赖
